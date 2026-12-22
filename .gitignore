@@ -1,0 +1,60 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+.zip
+
+# Секреты и окружение
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Логи и временные файлы
+*.log
+logs/
+*.tmp
+*.swp
+*.bak
+.cache/
+tmp/
+
+# Базы данных и дампы
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+# Docker (локальные данные)
+docker-compose.override.yml
+data/
+volumes/
+
+# IDE
+.idea/
+.vscode/
+*.iml
