@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-23T13:31:51.502Z",
+  "engineVersion": "1.4.1",
+  "mode": "web-site",
+  "pages": [
+    {
+      "file": "index.html",
+      "name": "all-page",
+      "summary": {
+        "qualityScore": 0,
+        "editablePercent": 100,
+        "errors": 0,
+        "warnings": 32,
+        "htmlBytes": 78029,
+        "sizeBytes": 445333
+      },
+      "issues": [
+        {
+          "level": "info",
+          "code": "svg-fallback",
+          "message": "Vector element exported as SVG (not editable HTML).",
+          "nodeId": "1141:67874",
+          "nodeName": "Vector"
+        },
+        {
+          "level": "info",
+          "code": "svg-fallback",
+          "message": "Vector element exported as SVG (not editable HTML).",
+          "nodeId": "1143:68176",
+          "nodeName": "cib:telegram-plane"
+        },
+        {
+          "level": "info",
+          "code": "svg-fallback",
+          "message": "Vector element exported as SVG (not editable HTML).",
+          "nodeId": "1141:67818",
+          "nodeName": "Text"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Wildberries\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43110",
+          "nodeName": "Wildberries"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43111",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Ozon\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43113",
+          "nodeName": "Ozon"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43114",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Яндекс Маркет\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43116",
+          "nodeName": "Яндекс Маркет"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43117",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"MPSTATS\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43119",
+          "nodeName": "MPSTATS"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43120",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Google Таблицы\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43122",
+          "nodeName": "Google Таблицы"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43123",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"1С\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43125",
+          "nodeName": "1С"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43126",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Битрикс24\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43128",
+          "nodeName": "Битрикс24"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43129",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"amoCRM\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43131",
+          "nodeName": "amoCRM"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43132",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Mango Office\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43134",
+          "nodeName": "Mango Office"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43135",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"UIS\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43137",
+          "nodeName": "UIS"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43138",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Т Банк Бизнес\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43140",
+          "nodeName": "Т-Банк Бизнес"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43141",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Сбер Бизнес\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43143",
+          "nodeName": "Сбер Бизнес"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43144",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Точка\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43146",
+          "nodeName": "Точка"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43147",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Финолог\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43149",
+          "nodeName": "Финолог"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43150",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"ПланФакт\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43152",
+          "nodeName": "ПланФакт"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (3.8:1) for \"✦\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43153",
+          "nodeName": "✦"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (2.3:1) for \"Яндекс Директ\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1134:43155",
+          "nodeName": "Яндекс Директ"
+        },
+        {
+          "level": "warning",
+          "code": "wcag-contrast",
+          "message": "Insufficient contrast ratio (1.1:1) for \"→\". WCAG minimum required: 4.5:1.",
+          "nodeId": "1147:83338",
+          "nodeName": "→"
+        },
+        {
+          "level": "info",
+          "code": "heading-skipped",
+          "message": "Skipped heading level (h1 followed by h3) in \"Аудит и план внедрения ИИ\".",
+          "nodeId": "1147:83331",
+          "nodeName": "Аудит и план внедрения ИИ"
+        }
+      ]
+    }
+  ],
+  "modals": []
+}
